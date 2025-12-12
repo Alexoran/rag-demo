@@ -1,0 +1,80 @@
+========================================
+RAG DEMO – RECOMMENDED PDF RESOURCES
+========================================
+
+Below is a curated list of useful PDF documents and reference materials 
+that you can download for learning, explaining, or documenting RAG systems.
+
+All links lead to publicly available PDFs or pages that allow PDF export.
+
+----------------------------------------
+1) PRACTICAL GUIDE TO BUILDING RAG
+----------------------------------------
+A simple and practical introduction to RAG concepts:
+chunking, embedding, vector search, and LLM grounding.
+
+PDF:
+https://ijcem.in/wp-content/uploads/PRACTICAL-GUIDE-TO-BUILDING-RETRIEVAL-AUGMENTED-GENERATION-RAG.pdf
+
+----------------------------------------
+2) RAG SURVEY (TECHNICAL)
+----------------------------------------
+A detailed academic survey covering different architectures,
+retrieval methods, and evaluation techniques.
+
+PDF:
+https://arxiv.org/pdf/2312.10997.pdf
+
+----------------------------------------
+3) RAG – GENTLE INTRODUCTION (LECTURE)
+----------------------------------------
+An accessible PDF explaining the main ideas of Retrieval-Augmented Generation.
+
+PDF:
+https://indico.cern.ch/event/1433679/contributions/6032028/attachments/2890543/5066702/RAG.pdf
+
+----------------------------------------
+4) AWS PRESCRIPTIVE RAG GUIDE
+----------------------------------------
+Covers RAG implementation approaches in practice.
+Useful for high-level architecture understanding.
+
+PDF:
+https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/retrieval-augmented-generation-options/retrieval-augmented-generation-options.pdf
+
+----------------------------------------
+5) LANGCHAIN RAG DOCUMENTATION
+----------------------------------------
+Official RAG guide by LangChain. Not PDF by default, but you can 
+save the page as PDF from your browser.
+
+Web:
+https://docs.langchain.com/oss/python/langchain/rag
+
+----------------------------------------
+6) WIKIPEDIA – RETRIEVAL AUGMENTED GENERATION
+----------------------------------------
+Simple introduction. Save as PDF via browser.
+
+Web:
+https://en.wikipedia.org/wiki/Retrieval-augmented_generation
+
+----------------------------------------
+7) SCRIBD – RAG OVERVIEW (PDF)
+----------------------------------------
+Another simple PDF overview (may require login on some devices).
+
+Web:
+https://www.scribd.com/document/887498220/Retrieval-Augmented-Generation-RAG
+
+----------------------------------------
+NOTES
+----------------------------------------
+- These PDFs are suggested only as reference/learning materials.
+- You can include them as recommended reading in your repository.
+- They are NOT required for your demo to run.
+- All of them help explain your architecture during an interview.
+
+========================================
+END OF FILE
+========================================

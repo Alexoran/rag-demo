@@ -4,6 +4,16 @@ export interface Document {
   metadata?: Record<string, unknown>;
 }
 
+export interface DocumentChunk {
+  id: string;
+  text: string;
+  metadata: {
+    source: string;
+    title?: string;
+    chunkIndex: number;
+  };
+}
+
 export interface VectorDocument extends Document {
   embedding: number[];
 }
