@@ -1,0 +1,65 @@
+AcmeCloud Pricing Plans
+
+We offer flexible pricing options to meet the needs of businesses of all sizes. All plans include a 14-day free trial with no credit card required.
+
+Starter Plan - $29/month
+
+Perfect for small teams and startups. Includes:
+- Up to 5 users
+- 10 GB storage
+- Basic analytics dashboard
+- Email support
+- Standard integrations
+- 99.5% uptime SLA
+
+Professional Plan - $79/month
+
+Ideal for growing businesses. Includes everything in Starter, plus:
+- Up to 25 users
+- 100 GB storage
+- Advanced analytics with custom reports
+- Priority email and chat support
+- API access (1000 requests/minute)
+- Custom branding options
+- 99.9% uptime SLA
+
+Enterprise Plan - $199/month
+
+For large organizations with complex needs. Includes everything in Professional, plus:
+- Unlimited users
+- 1 TB storage
+- AI-powered insights and predictions
+- 24/7 phone support with dedicated account manager
+- API access (10000 requests/minute)
+- Single sign-on (SSO) integration
+- Custom security policies
+- On-premise deployment option
+- 99.99% uptime SLA
+
+Annual Billing Discount
+
+Save 20% when you choose annual billing:
+- Starter: $278/year (save $70)
+- Professional: $758/year (save $190)
+- Enterprise: $1,910/year (save $478)
+
+Add-ons
+
+Additional features available for any plan:
+- Extra storage: $10/month per 50 GB
+- Additional users: $15/month per user
+- Advanced security pack: $50/month
+- Custom training sessions: $500 per session
+- Data migration assistance: Starting at $1,000
+
+Money-Back Guarantee
+
+We offer a 30-day money-back guarantee on all plans. If you're not satisfied with AcmeCloud, contact our support team for a full refund.
+
+Volume Discounts
+
+Organizations with more than 100 users are eligible for volume discounts. Contact our sales team at sales@acmecloud.example.com for a custom quote.
+
+Non-Profit Discount
+
+Registered non-profit organizations receive a 50% discount on all plans. Please provide documentation of your non-profit status when signing up.
